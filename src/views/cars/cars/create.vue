@@ -19,7 +19,7 @@
                     </b-col>
                     <b-col cols="12">
                         <b-form-group label="تصاویر">
-                            <VueFileAgent @select="imagesLoaded" :multiple="true" accept=".jpg,.png,.pdf" theme="grid"
+                            <VueFileAgent @select="imagesLoaded" :multiple="true" accept=".jpg,.png,.webp" theme="grid"
                                 deletable sortable />
                         </b-form-group>
                     </b-col>
@@ -86,7 +86,7 @@
                     <!-- Image -->
                     <b-col cols="12" md="12">
                         <b-form-group label="تصویر (URL)">
-                            <VueFileAgent @select="imageLoaded" :maxFiles="1" accept=".pdf,.jpg,.png" theme="grid"
+                            <VueFileAgent @select="imageLoaded" :maxFiles="1" accept=".webp,.jpg,.png" theme="grid"
                                 deletable sortable />
                         </b-form-group>
                         <span class="text-danger" v-if="errors.image">{{ errors.image[0] }}</span>

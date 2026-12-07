@@ -20,7 +20,7 @@
           <b-col cols="12">
             <b-form-group label="تصاویر">
               <VueFileAgent @update:rawModelValue="imageDeleted" @select="imagesLoaded"
-                v-model:rawModelValue="oldImages" :multiple="true" accept=".jpg,.png,.pdf" theme="grid" deletable
+                v-model:rawModelValue="oldImages" :multiple="true" accept=".jpg,.png,.webp" theme="grid" deletable
                 sortable />
             </b-form-group>
           </b-col>
@@ -87,7 +87,7 @@
           <b-col cols="12" md="12">
             <b-form-group label="تصویر اصلی">
               <VueFileAgent @select="imageLoaded" @update:rawModelValue="mainImageDeletedHandler"
-                :raw-model-value="oldMainImage" :maxFiles="1" accept=".jpg,.png" theme="grid" deletable sortable />
+                :raw-model-value="oldMainImage" :maxFiles="1" accept=".jpg,.png,.webp" theme="grid" deletable sortable />
               <b-form-invalid-feedback v-if="errors.image">{{ errors.image[0] }}</b-form-invalid-feedback>
             </b-form-group>
           </b-col>
